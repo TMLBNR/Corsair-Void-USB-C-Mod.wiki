@@ -21,4 +21,4 @@ https://www.robotshop.com/en/simple-usb-c-socket-breakout.html
 - thin wire or enamelled copper wire
  
 The enamelled copper wire should have a diameter of approx. 0.3 mm - 0.4 mm as the solder pads of the micro USB connector are only approx. 0.4mm wide. 
-I could not use a jumper cable, because the insulation was too thick.
+I could not use a jumper cable from an Arduino kit, because the insulation was too thick.
