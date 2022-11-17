@@ -1,4 +1,3 @@
-## Before we can begin
 ### Needed Tools:
 - Soldering Iron
 - Solder
