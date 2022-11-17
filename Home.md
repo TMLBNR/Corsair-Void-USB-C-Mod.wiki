@@ -1,4 +1,4 @@
-## Welcome to the Corsair-Void-USB-C-Mod wiki!
+### Welcome to the Corsair-Void-USB-C-Mod wiki!
  
 This is supposed to be a tutorial on how to convert a Corsair Void Wireless Headset from Micro USB to USB-C.
 
